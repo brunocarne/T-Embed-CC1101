@@ -1,0 +1,105 @@
+Processing black_sh33p (platform: espressif32@6.13.0; board: T_Embed_PN532; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/T_Embed_PN532.html
+PLATFORM: Espressif 32 (6.13.0) > LilyGo T-Embed-PN532 (16M Flash 8M QSPI PSRAM)
+HARDWARE: ESP32S3 240MHz, 320KB RAM, 16MB Flash
+DEBUG: Current (cmsis-dap) External (cmsis-dap, esp-bridge, esp-builtin, esp-prog, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES: 
+ - framework-arduinoespressif32 @ 3.20017.241212+sha.dcc1105b 
+ - tool-esptoolpy @ 2.41100.260830 (4.11.0) 
+ - toolchain-riscv32-esp @ 8.4.0+2021r2-patch5 
+ - toolchain-xtensa-esp32s3 @ 8.4.0+2021r2-patch5
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Library Manager: Installing Carrier
+Warning! Could not find the package with 'Carrier' requirements
+Library Manager: Installing blespam
+Warning! Could not find the package with 'blespam' requirements
+Library Manager: Installing subghz
+Warning! Could not find the package with 'subghz' requirements
+Library Manager: Installing wifiatk
+Warning! Could not find the package with 'wifiatk' requirements
+Found 47 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- Adafruit NeoPixel @ 1.16.0
+|-- Adafruit PN532 @ 1.3.4
+|-- IRremoteESP8266 @ 2.9.0
+|-- NimBLE-Arduino @ 2.6.1
+|-- RadioLib @ 7.8.1
+|-- WiFi @ 2.0.0
+|-- RotaryEncoder @ 1.5.3
+|-- SD @ 2.0.0
+|-- BQ27220
+|-- Wire @ 2.0.0
+|-- XPowersLib @ 0.3.0
+|-- Preferences @ 2.0.0
+|-- DNSServer @ 2.0.0
+|-- WebServer @ 2.0.0
+|-- SPI @ 2.0.0
+|-- TFT_eSPI @ 2.5.43
+Building in release mode
+Compiling .pio\build\black_sh33p\src\modules\pentest\pentest_menu.cpp.o
+Compiling .pio\build\black_sh33p\lib505\Adafruit NeoPixel\psoc6.c.o
+Compiling .pio\build\black_sh33p\lib798\Wire\Wire.cpp.o
+Archiving .pio\build\black_sh33p\lib505\libAdafruit NeoPixel.a
+Compiling .pio\build\black_sh33p\lib09b\SPI\SPI.cpp.o
+Indexing .pio\build\black_sh33p\lib505\libAdafruit NeoPixel.a
+In file included from src/modules/pentest/pentest_menu.cpp:4:
+.pio/libdeps/black_sh33p/RadioLib/src/RadioLib.h:69:4: warning: #warning "Use of USB CDC for debug output is not recommended (might stop on first sleep). Use hardware UART instead." [-Wcpp]
+   #warning "Use of USB CDC for debug output is not recommended (might stop on first sleep). Use hardware UART instead."
+    ^~~~~~~
+Compiling .pio\build\black_sh33p\lib714\Adafruit BusIO\Adafruit_BusIO_Register.cpp.o
+Archiving .pio\build\black_sh33p\lib798\libWire.a
+Archiving .pio\build\black_sh33p\lib09b\libSPI.a
+Indexing .pio\build\black_sh33p\lib798\libWire.a
+Indexing .pio\build\black_sh33p\lib09b\libSPI.a
+Compiling .pio\build\black_sh33p\lib714\Adafruit BusIO\Adafruit_GenericDevice.cpp.o
+Compiling .pio\build\black_sh33p\lib714\Adafruit BusIO\Adafruit_I2CDevice.cpp.o
+src/modules/pentest/pentest_menu.cpp: In function 'bool {anonymous}::ccInit(float, CC1101*&, Module*&)':
+src/modules/pentest/pentest_menu.cpp:46:9: error: 'BS_CC1101_CS' was not declared in this scope
+     if (BS_CC1101_CS < 0) return false;
+         ^~~~~~~~~~~~
+src/modules/pentest/pentest_menu.cpp:46:9: note: suggested alternative: 'BS_PIN_CC1101_CS'
+     if (BS_CC1101_CS < 0) return false;
+         ^~~~~~~~~~~~
+         BS_PIN_CC1101_CS
+src/modules/pentest/pentest_menu.cpp:52:29: error: 'BS_CC1101_CS' was not declared in this scope
+         outMod = new Module(BS_CC1101_CS, BS_CC1101_GDO0, RADIOLIB_NC, BS_CC1101_GDO2, SpiBus::instance());
+                             ^~~~~~~~~~~~
+src/modules/pentest/pentest_menu.cpp:52:29: note: suggested alternative: 'BS_PIN_CC1101_CS'
+         outMod = new Module(BS_CC1101_CS, BS_CC1101_GDO0, RADIOLIB_NC, BS_CC1101_GDO2, SpiBus::instance());
+                             ^~~~~~~~~~~~
+                             BS_PIN_CC1101_CS
+src/modules/pentest/pentest_menu.cpp:52:43: error: 'BS_CC1101_GDO0' was not declared in this scope
+         outMod = new Module(BS_CC1101_CS, BS_CC1101_GDO0, RADIOLIB_NC, BS_CC1101_GDO2, SpiBus::instance());
+                                           ^~~~~~~~~~~~~~
+src/modules/pentest/pentest_menu.cpp:52:43: note: suggested alternative: 'BS_PIN_CC1101_GDO0'
+         outMod = new Module(BS_CC1101_CS, BS_CC1101_GDO0, RADIOLIB_NC, BS_CC1101_GDO2, SpiBus::instance());
+                                           ^~~~~~~~~~~~~~
+                                           BS_PIN_CC1101_GDO0
+src/modules/pentest/pentest_menu.cpp:52:72: error: 'BS_CC1101_GDO2' was not declared in this scope
+         outMod = new Module(BS_CC1101_CS, BS_CC1101_GDO0, RADIOLIB_NC, BS_CC1101_GDO2, SpiBus::instance());
+                                                                        ^~~~~~~~~~~~~~
+src/modules/pentest/pentest_menu.cpp:52:72: note: suggested alternative: 'BS_PIN_CC1101_GDO2'
+         outMod = new Module(BS_CC1101_CS, BS_CC1101_GDO0, RADIOLIB_NC, BS_CC1101_GDO2, SpiBus::instance());
+                                                                        ^~~~~~~~~~~~~~
+                                                                        BS_PIN_CC1101_GDO2
+src/modules/pentest/pentest_menu.cpp: In function 'void {anonymous}::captureRollingCode()':
+src/modules/pentest/pentest_menu.cpp:341:9: error: 'BS_CC1101_CS' was not declared in this scope
+     if (BS_CC1101_CS < 0 || BS_CC1101_GDO2 < 0) {
+         ^~~~~~~~~~~~
+src/modules/pentest/pentest_menu.cpp:341:9: note: suggested alternative: 'BS_PIN_CC1101_CS'
+     if (BS_CC1101_CS < 0 || BS_CC1101_GDO2 < 0) {
+         ^~~~~~~~~~~~
+         BS_PIN_CC1101_CS
+src/modules/pentest/pentest_menu.cpp:341:29: error: 'BS_CC1101_GDO2' was not declared in this scope
+     if (BS_CC1101_CS < 0 || BS_CC1101_GDO2 < 0) {
+                             ^~~~~~~~~~~~~~
+src/modules/pentest/pentest_menu.cpp:341:29: note: suggested alternative: 'BS_PIN_CC1101_GDO2'
+     if (BS_CC1101_CS < 0 || BS_CC1101_GDO2 < 0) {
+                             ^~~~~~~~~~~~~~
+                             BS_PIN_CC1101_GDO2
+*** [.pio\build\black_sh33p\src\modules\pentest\pentest_menu.cpp.o] Error 1
+========================= [FAILED] Took 18.79 seconds =========================

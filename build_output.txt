@@ -1,0 +1,734 @@
+Processing black_sh33p (platform: espressif32@6.13.0; board: T_Embed_PN532; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/T_Embed_PN532.html
+PLATFORM: Espressif 32 (6.13.0) > LilyGo T-Embed-PN532 (16M Flash 8M QSPI PSRAM)
+HARDWARE: ESP32S3 240MHz, 320KB RAM, 16MB Flash
+DEBUG: Current (cmsis-dap) External (cmsis-dap, esp-bridge, esp-builtin, esp-prog, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES: 
+ - framework-arduinoespressif32 @ 3.20017.241212+sha.dcc1105b 
+ - tool-esptoolpy @ 2.41100.260830 (4.11.0) 
+ - toolchain-riscv32-esp @ 8.4.0+2021r2-patch5 
+ - toolchain-xtensa-esp32s3 @ 8.4.0+2021r2-patch5
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Library Manager: Installing Carrier
+Warning! Could not find the package with 'Carrier' requirements
+Library Manager: Installing blespam
+Warning! Could not find the package with 'blespam' requirements
+Library Manager: Installing subghz
+Warning! Could not find the package with 'subghz' requirements
+Library Manager: Installing wifiatk
+Warning! Could not find the package with 'wifiatk' requirements
+Found 47 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- Adafruit NeoPixel @ 1.16.0
+|-- Adafruit PN532 @ 1.3.4
+|-- IRremoteESP8266 @ 2.9.0
+|-- NimBLE-Arduino @ 2.6.1
+|-- RadioLib @ 7.8.1
+|-- WiFi @ 2.0.0
+|-- RotaryEncoder @ 1.5.3
+|-- SD @ 2.0.0
+|-- BQ27220
+|-- Wire @ 2.0.0
+|-- XPowersLib @ 0.3.0
+|-- Preferences @ 2.0.0
+|-- DNSServer @ 2.0.0
+|-- WebServer @ 2.0.0
+|-- SPI @ 2.0.0
+|-- TFT_eSPI @ 2.5.43
+Building in release mode
+Compiling .pio\build\black_sh33p\FrameworkArduinoVariant\variant.cpp.o
+Compiling .pio\build\black_sh33p\src\hal\input_encoder.cpp.o
+Compiling .pio\build\black_sh33p\src\hal\logger.cpp.o
+Compiling .pio\build\black_sh33p\src\hal\power_pmu.cpp.o
+Compiling .pio\build\black_sh33p\src\hal\spi_bus.cpp.o
+Compiling .pio\build\black_sh33p\src\hal\storage_sd.cpp.o
+Compiling .pio\build\black_sh33p\src\main.cpp.o
+Compiling .pio\build\black_sh33p\src\modules\ble\ble_iphone.cpp.o
+Compiling .pio\build\black_sh33p\src\modules\blespam\ble_spam.cpp.o
+In file included from src/main.cpp:2:
+.pio/libdeps/black_sh33p/RadioLib/src/RadioLib.h:69:4: warning: #warning "Use of USB CDC for debug output is not recommended (might stop on first sleep). Use hardware UART instead." [-Wcpp]
+   #warning "Use of USB CDC for debug output is not recommended (might stop on first sleep). Use hardware UART instead."
+    ^~~~~~~
+src/modules/ble/ble_iphone.cpp: In function 'void {anonymous}::runIphoneTransferServer()':
+src/modules/ble/ble_iphone.cpp:141:16: warning: 'bool NimBLEService::start()' is deprecated: NimBLEService::start() has no effect. Services are started when the server is started. [-Wdeprecated-declarations]
+     svc->start();
+                ^
+In file included from .pio/libdeps/black_sh33p/NimBLE-Arduino/src/NimBLEDevice.h:299,
+                 from src/modules/ble/ble_iphone.cpp:7:
+.pio/libdeps/black_sh33p/NimBLE-Arduino/src/NimBLEService.h:51:10: note: declared here
+     bool start() { return true; }
+          ^~~~~
+Compiling .pio\build\black_sh33p\src\modules\carrier\carrier_menu.cpp.o
+Compiling .pio\build\black_sh33p\src\modules\chameleon\chameleon_ultra.cpp.o
+Compiling .pio\build\black_sh33p\src\modules\ir\ir_br.cpp.o
+Compiling .pio\build\black_sh33p\src\modules\nrf24\nrf24_tools.cpp.o
+In file included from src/modules/carrier/carrier_menu.cpp:4:
+.pio/libdeps/black_sh33p/RadioLib/src/RadioLib.h:69:4: warning: #warning "Use of USB CDC for debug output is not recommended (might stop on first sleep). Use hardware UART instead." [-Wcpp]
+   #warning "Use of USB CDC for debug output is not recommended (might stop on first sleep). Use hardware UART instead."
+    ^~~~~~~
+In file included from src/modules/nrf24/nrf24_tools.cpp:9:
+.pio/libdeps/black_sh33p/RadioLib/src/RadioLib.h:69:4: warning: #warning "Use of USB CDC for debug output is not recommended (might stop on first sleep). Use hardware UART instead." [-Wcpp]
+   #warning "Use of USB CDC for debug output is not recommended (might stop on first sleep). Use hardware UART instead."
+    ^~~~~~~
+In file included from src/modules/nrf24/nrf24_tools.cpp:3:
+src/config/theme.h:8:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kBgBlack      = 0x0841; // #08080A Preto profundo
+                 ^~~~~~~~
+src/config/theme.h:9:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kSurfaceDark  = 0x18E3; // #181C18 Cinza chumbo
+                 ^~~~~~~~~~~~
+src/config/theme.h:10:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kCardGray     = 0x2965; // #282C28 Cinza card selecionado
+                 ^~~~~~~~~
+src/config/theme.h:11:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kBorderGray   = 0x4228; // #404440 Borda sutil
+                 ^~~~~~~~~~~
+src/config/theme.h:12:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kTextMuted    = 0x9CF3; // #9C9E9C Cinza texto secundário
+                 ^~~~~~~~~~
+src/config/theme.h:13:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kTextPrimary  = 0xF7BE; // #F0F2F0 Branco suave
+                 ^~~~~~~~~~~~
+src/config/theme.h:15:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kRedAccent    = 0xD8A4; // #DC1420 Vermelho Black Sh33p
+                 ^~~~~~~~~~
+src/config/theme.h:16:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kRedBright    = 0xF800; // #FF0000 Vermelho alerta
+                 ^~~~~~~~~~
+src/config/theme.h:17:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kRedDark      = 0x6000; // #600000 Vermelho escuro
+                 ^~~~~~~~
+src/config/theme.h:19:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kStatusOk     = 0x2E8B; // #2ED158 Verde discreto para status OK
+                 ^~~~~~~~~
+src/config/theme.h:20:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kStatusWarn   = 0xFD20; // #FFA500 Laranja aviso
+                 ^~~~~~~~~~~
+src/config/theme.h:21:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline bool     kShowBorder   = true;   // border: 0 ou 1 em theme.json
+                 ^~~~~~~~~~~
+Compiling .pio\build\black_sh33p\src\modules\subghz\subghz_br.cpp.o
+Compiling .pio\build\black_sh33p\src\modules\wifi\wifi_tools.cpp.o
+Compiling .pio\build\black_sh33p\src\modules\wifiatk\wifi_attacks.cpp.o
+Compiling .pio\build\black_sh33p\src\ui\display_ui.cpp.o
+In file included from src/modules/subghz/subghz_br.cpp:10:
+.pio/libdeps/black_sh33p/RadioLib/src/RadioLib.h:69:4: warning: #warning "Use of USB CDC for debug output is not recommended (might stop on first sleep). Use hardware UART instead." [-Wcpp]
+   #warning "Use of USB CDC for debug output is not recommended (might stop on first sleep). Use hardware UART instead."
+    ^~~~~~~
+In file included from src/modules/subghz/subghz_br.cpp:3:
+src/config/theme.h:8:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kBgBlack      = 0x0841; // #08080A Preto profundo
+                 ^~~~~~~~
+src/config/theme.h:9:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kSurfaceDark  = 0x18E3; // #181C18 Cinza chumbo
+                 ^~~~~~~~~~~~
+src/config/theme.h:10:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kCardGray     = 0x2965; // #282C28 Cinza card selecionado
+                 ^~~~~~~~~
+src/config/theme.h:11:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kBorderGray   = 0x4228; // #404440 Borda sutil
+                 ^~~~~~~~~~~
+src/config/theme.h:12:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kTextMuted    = 0x9CF3; // #9C9E9C Cinza texto secundário
+                 ^~~~~~~~~~
+src/config/theme.h:13:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kTextPrimary  = 0xF7BE; // #F0F2F0 Branco suave
+                 ^~~~~~~~~~~~
+src/config/theme.h:15:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kRedAccent    = 0xD8A4; // #DC1420 Vermelho Black Sh33p
+                 ^~~~~~~~~~
+src/config/theme.h:16:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kRedBright    = 0xF800; // #FF0000 Vermelho alerta
+                 ^~~~~~~~~~
+src/config/theme.h:17:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kRedDark      = 0x6000; // #600000 Vermelho escuro
+                 ^~~~~~~~
+src/config/theme.h:19:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kStatusOk     = 0x2E8B; // #2ED158 Verde discreto para status OK
+                 ^~~~~~~~~
+src/config/theme.h:20:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kStatusWarn   = 0xFD20; // #FFA500 Laranja aviso
+                 ^~~~~~~~~~~
+src/config/theme.h:21:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline bool     kShowBorder   = true;   // border: 0 ou 1 em theme.json
+                 ^~~~~~~~~~~
+In file included from src/modules/wifi/wifi_tools.cpp:3:
+src/config/theme.h:8:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kBgBlack      = 0x0841; // #08080A Preto profundo
+                 ^~~~~~~~
+src/config/theme.h:9:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kSurfaceDark  = 0x18E3; // #181C18 Cinza chumbo
+                 ^~~~~~~~~~~~
+src/config/theme.h:10:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kCardGray     = 0x2965; // #282C28 Cinza card selecionado
+                 ^~~~~~~~~
+src/config/theme.h:11:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kBorderGray   = 0x4228; // #404440 Borda sutil
+                 ^~~~~~~~~~~
+src/config/theme.h:12:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kTextMuted    = 0x9CF3; // #9C9E9C Cinza texto secundário
+                 ^~~~~~~~~~
+src/config/theme.h:13:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kTextPrimary  = 0xF7BE; // #F0F2F0 Branco suave
+                 ^~~~~~~~~~~~
+src/config/theme.h:15:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kRedAccent    = 0xD8A4; // #DC1420 Vermelho Black Sh33p
+                 ^~~~~~~~~~
+src/config/theme.h:16:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kRedBright    = 0xF800; // #FF0000 Vermelho alerta
+                 ^~~~~~~~~~
+src/config/theme.h:17:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kRedDark      = 0x6000; // #600000 Vermelho escuro
+                 ^~~~~~~~
+src/config/theme.h:19:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kStatusOk     = 0x2E8B; // #2ED158 Verde discreto para status OK
+                 ^~~~~~~~~
+src/config/theme.h:20:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kStatusWarn   = 0xFD20; // #FFA500 Laranja aviso
+                 ^~~~~~~~~~~
+src/config/theme.h:21:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline bool     kShowBorder   = true;   // border: 0 ou 1 em theme.json
+                 ^~~~~~~~~~~
+In file included from src/ui/display_ui.cpp:3:
+src/config/theme.h:8:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kBgBlack      = 0x0841; // #08080A Preto profundo
+                 ^~~~~~~~
+src/config/theme.h:9:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kSurfaceDark  = 0x18E3; // #181C18 Cinza chumbo
+                 ^~~~~~~~~~~~
+src/config/theme.h:10:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kCardGray     = 0x2965; // #282C28 Cinza card selecionado
+                 ^~~~~~~~~
+src/config/theme.h:11:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kBorderGray   = 0x4228; // #404440 Borda sutil
+                 ^~~~~~~~~~~
+src/config/theme.h:12:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kTextMuted    = 0x9CF3; // #9C9E9C Cinza texto secundário
+                 ^~~~~~~~~~
+src/config/theme.h:13:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kTextPrimary  = 0xF7BE; // #F0F2F0 Branco suave
+                 ^~~~~~~~~~~~
+src/config/theme.h:15:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kRedAccent    = 0xD8A4; // #DC1420 Vermelho Black Sh33p
+                 ^~~~~~~~~~
+src/config/theme.h:16:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kRedBright    = 0xF800; // #FF0000 Vermelho alerta
+                 ^~~~~~~~~~
+src/config/theme.h:17:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kRedDark      = 0x6000; // #600000 Vermelho escuro
+                 ^~~~~~~~
+src/config/theme.h:19:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kStatusOk     = 0x2E8B; // #2ED158 Verde discreto para status OK
+                 ^~~~~~~~~
+src/config/theme.h:20:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kStatusWarn   = 0xFD20; // #FFA500 Laranja aviso
+                 ^~~~~~~~~~~
+src/config/theme.h:21:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline bool     kShowBorder   = true;   // border: 0 ou 1 em theme.json
+                 ^~~~~~~~~~~
+Building .pio\build\black_sh33p\bootloader.bin
+Generating partitions .pio\build\black_sh33p\partitions.bin
+esptool.py v4.11.0
+Creating esp32s3 image...
+Merged 1 ELF section
+Successfully created esp32s3 image.
+Compiling .pio\build\black_sh33p\lib505\Adafruit NeoPixel\Adafruit_NeoPixel.cpp.o
+Compiling .pio\build\black_sh33p\lib505\Adafruit NeoPixel\Adafruit_Neopixel_RP2.cpp.o
+Compiling .pio\build\black_sh33p\lib505\Adafruit NeoPixel\esp.c.o
+Compiling .pio\build\black_sh33p\lib505\Adafruit NeoPixel\esp8266.c.o
+Compiling .pio\build\black_sh33p\lib505\Adafruit NeoPixel\kendyte_k210.c.o
+Compiling .pio\build\black_sh33p\lib505\Adafruit NeoPixel\psoc6.c.o
+Compiling .pio\build\black_sh33p\lib798\Wire\Wire.cpp.o
+Compiling .pio\build\black_sh33p\lib09b\SPI\SPI.cpp.o
+Compiling .pio\build\black_sh33p\lib714\Adafruit BusIO\Adafruit_BusIO_Register.cpp.o
+Archiving .pio\build\black_sh33p\lib505\libAdafruit NeoPixel.a
+Indexing .pio\build\black_sh33p\lib505\libAdafruit NeoPixel.a
+Compiling .pio\build\black_sh33p\lib714\Adafruit BusIO\Adafruit_GenericDevice.cpp.o
+Archiving .pio\build\black_sh33p\lib798\libWire.a
+Archiving .pio\build\black_sh33p\lib09b\libSPI.a
+Compiling .pio\build\black_sh33p\lib714\Adafruit BusIO\Adafruit_I2CDevice.cpp.o
+Indexing .pio\build\black_sh33p\lib798\libWire.a
+Compiling .pio\build\black_sh33p\lib714\Adafruit BusIO\Adafruit_SPIDevice.cpp.o
+Indexing .pio\build\black_sh33p\lib09b\libSPI.a
+Compiling .pio\build\black_sh33p\libddc\Adafruit PN532\Adafruit_PN532.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\IRac.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\IRrecv.cpp.o
+Archiving .pio\build\black_sh33p\lib714\libAdafruit BusIO.a
+Indexing .pio\build\black_sh33p\lib714\libAdafruit BusIO.a
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\IRsend.cpp.o
+Archiving .pio\build\black_sh33p\libddc\libAdafruit PN532.a
+Indexing .pio\build\black_sh33p\libddc\libAdafruit PN532.a
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\IRtext.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\IRtimer.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\IRutils.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Airton.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Airwell.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Aiwa.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Amcor.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Argo.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Arris.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_BluestarHeavy.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Bosch.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Bose.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Carrier.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_ClimaButler.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Coolix.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Corona.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Daikin.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Delonghi.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Denon.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Dish.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Doshisha.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Ecoclim.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Electra.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_EliteScreens.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Epson.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Eurom.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Fujitsu.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_GICable.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_GlobalCache.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Goodweather.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Gorenje.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Gree.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Haier.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Hitachi.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Inax.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_JVC.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Kelon.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Kelvinator.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_LG.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Lasertag.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Lego.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Lutron.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_MWM.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Magiquest.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Metz.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Midea.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_MilesTag2.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Mirage.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Mitsubishi.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_MitsubishiHeavy.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Multibrackets.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_NEC.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Neoclima.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Nikai.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Panasonic.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Pioneer.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Pronto.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_RC5_RC6.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_RCMM.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Rhoss.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Samsung.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Sanyo.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Sharp.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Sherwood.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Sony.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Symphony.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Tcl.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Technibel.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Teco.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Teknopoint.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Toshiba.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Toto.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Transcold.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Trotec.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Truma.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Vestel.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Voltas.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Whirlpool.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Whynter.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Wowwee.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Xmp.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_York.cpp.o
+Compiling .pio\build\black_sh33p\libdfc\IRremoteESP8266\ir_Zepeal.cpp.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\NimBLE2904.cpp.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\NimBLEAddress.cpp.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\NimBLEAdvertisedDevice.cpp.o
+Archiving .pio\build\black_sh33p\libdfc\libIRremoteESP8266.a
+Indexing .pio\build\black_sh33p\libdfc\libIRremoteESP8266.a
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\NimBLEAdvertisementData.cpp.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\NimBLEAdvertising.cpp.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\NimBLEAttValue.cpp.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\NimBLEBeacon.cpp.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\NimBLECharacteristic.cpp.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\NimBLEClient.cpp.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\NimBLEDescriptor.cpp.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\NimBLEDevice.cpp.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\NimBLEEddystoneTLM.cpp.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\NimBLEExtAdvertising.cpp.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\NimBLEHIDDevice.cpp.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\NimBLEL2CAPChannel.cpp.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\NimBLEL2CAPServer.cpp.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\NimBLERemoteCharacteristic.cpp.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\NimBLERemoteDescriptor.cpp.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\NimBLERemoteService.cpp.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\NimBLERemoteValueAttribute.cpp.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\NimBLEScan.cpp.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\NimBLEServer.cpp.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\NimBLEService.cpp.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\NimBLEStream.cpp.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\NimBLEUUID.cpp.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\NimBLEUtils.cpp.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\esp_port\esp-hci\src\esp_nimble_hci.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\esp_port\esp-hci\src\na_hci_driver.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\esp_port\esp-hci\src\na_hci_transport.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\esp_port\port\src\exp_nimble_mem.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\ext\tinycrypt\src\aes_decrypt.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\ext\tinycrypt\src\aes_encrypt.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\ext\tinycrypt\src\cbc_mode.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\ext\tinycrypt\src\ccm_mode.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\ext\tinycrypt\src\cmac_mode.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\ext\tinycrypt\src\ctr_mode.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\ext\tinycrypt\src\ctr_prng.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\ext\tinycrypt\src\ecc.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\ext\tinycrypt\src\ecc_dh.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\ext\tinycrypt\src\ecc_dsa.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\ext\tinycrypt\src\ecc_platform_specific.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\ext\tinycrypt\src\hmac.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\ext\tinycrypt\src\hmac_prng.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\ext\tinycrypt\src\sha256.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\ext\tinycrypt\src\utils.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\controller\src\ble_ll.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\controller\src\ble_ll_adv.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\controller\src\ble_ll_conn.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\controller\src\ble_ll_conn_hci.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\controller\src\ble_ll_crypto.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\controller\src\ble_ll_ctrl.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\controller\src\ble_ll_dtm.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\controller\src\ble_ll_hci.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\controller\src\ble_ll_hci_ev.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\controller\src\ble_ll_hci_supp_cmd.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\controller\src\ble_ll_hci_vs.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\controller\src\ble_ll_iso.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\controller\src\ble_ll_iso_big.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\controller\src\ble_ll_isoal.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\controller\src\ble_ll_pdu.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\controller\src\ble_ll_rand.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\controller\src\ble_ll_resolv.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\controller\src\ble_ll_rfmgmt.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\controller\src\ble_ll_scan.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\controller\src\ble_ll_scan_aux.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\controller\src\ble_ll_sched.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\controller\src\ble_ll_sync.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\controller\src\ble_ll_trace.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\controller\src\ble_ll_utils.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\controller\src\ble_ll_whitelist.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\drivers\nrf51\src\ble_hw.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\drivers\nrf51\src\ble_phy.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\drivers\nrf5x\src\ble_hw.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\drivers\nrf5x\src\ble_phy.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\drivers\nrf5x\src\ble_phy_trace.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\drivers\nrf5x\src\nrf52\phy.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\drivers\nrf5x\src\nrf53\phy.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\mesh\src\access.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\mesh\src\adv.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\mesh\src\adv_ext.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\mesh\src\adv_legacy.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\mesh\src\aes-ccm.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\mesh\src\app_keys.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\mesh\src\beacon.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\mesh\src\cdb.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\mesh\src\cfg.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\mesh\src\cfg_cli.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\mesh\src\cfg_srv.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\mesh\src\crypto.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\mesh\src\friend.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\mesh\src\glue.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\mesh\src\health_cli.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\mesh\src\health_srv.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\mesh\src\heartbeat.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\mesh\src\light_model.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\mesh\src\lpn.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\mesh\src\mesh.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\mesh\src\model_cli.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\mesh\src\model_srv.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\mesh\src\msg.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\mesh\src\net.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\mesh\src\pb_adv.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\mesh\src\pb_gatt.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\mesh\src\pb_gatt_srv.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\mesh\src\prov.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\mesh\src\prov_device.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\mesh\src\provisioner.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\mesh\src\proxy.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\mesh\src\proxy_msg.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\mesh\src\proxy_srv.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\mesh\src\rpl.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\mesh\src\settings.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\mesh\src\shell.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\mesh\src\subnet.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\mesh\src\testing.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\mesh\src\transport.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\services\gap\src\ble_svc_gap.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\services\gatt\src\ble_svc_gatt.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_aes_ccm.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_att.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_att_clt.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_att_cmd.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_att_svr.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_dtm.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_ead.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_eatt.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_eddystone.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_gap.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_gattc.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_gattc_cache.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_gattc_cache_conn.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_gatts.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_gatts_lcl.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_hs.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_hs_adv.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_hs_atomic.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_hs_cfg.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_hs_conn.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_hs_flow.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_hs_hci.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_hs_hci_cmd.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_hs_hci_evt.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_hs_hci_util.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_hs_id.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_hs_log.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_hs_mbuf.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_hs_misc.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_hs_mqueue.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_hs_periodic_sync.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_hs_pvcy.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_hs_resolv.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_hs_shutdown.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_hs_startup.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_hs_stop.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_ibeacon.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_l2cap.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_l2cap_coc.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_l2cap_sig.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_l2cap_sig_cmd.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_sm.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_sm_alg.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_sm_cmd.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_sm_lgcy.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_sm_sc.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_store.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_store_util.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\src\ble_uuid.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\store\config\src\ble_store_config.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\store\config\src\ble_store_config_conf.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\store\config\src\ble_store_nvs.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\store\ram\src\ble_store_ram.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\host\util\src\addr.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\transport\common\hci_h4\src\hci_h4.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\transport\common\hci_ipc\src\hci_ipc.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\transport\esp_ipc\src\hci_esp_ipc.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\transport\esp_ipc_legacy\src\hci_esp_ipc_legacy.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\transport\nrf5340\src\nrf5340_ble_hci.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\nimble\transport\src\transport.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\porting\nimble\src\endian.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\porting\nimble\src\hal_timer.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\porting\nimble\src\mem.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\porting\nimble\src\nimble_port.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\porting\nimble\src\os_cputime.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\porting\nimble\src\os_cputime_pwr2.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\porting\nimble\src\os_mbuf.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\porting\nimble\src\os_mempool.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\porting\nimble\src\os_msys_init.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\porting\npl\freertos\src\nimble_port_freertos.c.o
+Compiling .pio\build\black_sh33p\liba9f\NimBLE-Arduino\nimble\porting\npl\freertos\src\npl_os_freertos.c.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\Hal.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\Module.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\hal\Arduino\ArduinoHal.cpp.o
+Archiving .pio\build\black_sh33p\liba9f\libNimBLE-Arduino.a
+Indexing .pio\build\black_sh33p\liba9f\libNimBLE-Arduino.a
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\hal\ESP-IDF\EspHal.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\hal\RPiPico\PicoHal.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\hal\Stm32duino\Stm32wlHal.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\CC1101\CC1101.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\LLCC68\LLCC68.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\LR11x0\LR1110.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\LR11x0\LR1120.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\LR11x0\LR1121.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\LR11x0\LR11x0.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\LR11x0\LR11x0_commands.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\LR11x0\LR11x0_crypto.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\LR11x0\LR11x0_gnss.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\LR11x0\LR11x0_wifi.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\LR11x0\LR_common.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\LR2021\LR2021.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\LR2021\LR2021_cmds_chip_control.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\LR2021\LR2021_cmds_flrc.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\LR2021\LR2021_cmds_gfsk.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\LR2021\LR2021_cmds_lora.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\LR2021\LR2021_cmds_misc.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\LR2021\LR2021_cmds_ook.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\LR2021\LR2021_cmds_oqpsk.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\LR2021\LR2021_cmds_radio.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\LR2021\LR2021_cmds_ranging.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\LR2021\LR2021_config.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\RF69\RF69.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\SX123x\SX1231.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\SX123x\SX1233.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\SX126x\STM32WLx.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\SX126x\SX1261.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\SX126x\SX1262.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\SX126x\SX1268.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\SX126x\SX126x.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\SX126x\SX126x_LR_FHSS.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\SX126x\SX126x_commands.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\SX126x\SX126x_config.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\SX127x\SX1272.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\SX127x\SX1273.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\SX127x\SX1276.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\SX127x\SX1277.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\SX127x\SX1278.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\SX127x\SX1279.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\SX127x\SX127x.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\SX128x\SX1280.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\SX128x\SX1281.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\SX128x\SX1282.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\SX128x\SX128x.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\Si443x\Si4430.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\Si443x\Si4431.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\Si443x\Si4432.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\Si443x\Si443x.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\modules\nRF24\nRF24.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\protocols\ADSB\ADSB.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\protocols\AFSK\AFSK.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\protocols\APRS\APRS.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\protocols\AX25\AX25.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\protocols\BellModem\BellModem.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\protocols\ExternalRadio\ExternalRadio.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\protocols\FSK4\FSK4.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\protocols\Hellschreiber\Hellschreiber.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\protocols\LoRaWAN\LoRaWAN.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\protocols\LoRaWAN\LoRaWANBands.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\protocols\LoRaWAN\LoRaWANPacMan.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\protocols\LoRaWAN\LoRaWANPackageTS003.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\protocols\LoRaWAN\LoRaWANPackageTS009.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\protocols\Morse\Morse.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\protocols\Pager\Pager.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\protocols\PhysicalLayer\PhysicalLayer.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\protocols\Print\ITA2String.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\protocols\Print\Print.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\protocols\RTTY\RTTY.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\protocols\SSTV\SSTV.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\utils\BCH.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\utils\CRC.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\utils\ConvCode.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\utils\Cryptography.cpp.o
+Compiling .pio\build\black_sh33p\libeb2\RadioLib\utils\Utils.cpp.o
+Compiling .pio\build\black_sh33p\lib6ba\WiFi\WiFi.cpp.o
+Archiving .pio\build\black_sh33p\libeb2\libRadioLib.a
+Compiling .pio\build\black_sh33p\lib6ba\WiFi\WiFiAP.cpp.o
+Compiling .pio\build\black_sh33p\lib6ba\WiFi\WiFiClient.cpp.o
+Indexing .pio\build\black_sh33p\libeb2\libRadioLib.a
+Compiling .pio\build\black_sh33p\lib6ba\WiFi\WiFiGeneric.cpp.o
+Compiling .pio\build\black_sh33p\lib6ba\WiFi\WiFiMulti.cpp.o
+Compiling .pio\build\black_sh33p\lib6ba\WiFi\WiFiSTA.cpp.o
+Compiling .pio\build\black_sh33p\lib6ba\WiFi\WiFiScan.cpp.o
+Compiling .pio\build\black_sh33p\lib6ba\WiFi\WiFiServer.cpp.o
+Compiling .pio\build\black_sh33p\lib6ba\WiFi\WiFiUdp.cpp.o
+Compiling .pio\build\black_sh33p\lib4b0\RotaryEncoder\RotaryEncoder.cpp.o
+Compiling .pio\build\black_sh33p\lib711\FS\FS.cpp.o
+Compiling .pio\build\black_sh33p\lib711\FS\vfs_api.cpp.o
+Archiving .pio\build\black_sh33p\lib6ba\libWiFi.a
+Indexing .pio\build\black_sh33p\lib6ba\libWiFi.a
+Archiving .pio\build\black_sh33p\lib4b0\libRotaryEncoder.a
+Indexing .pio\build\black_sh33p\lib4b0\libRotaryEncoder.a
+Compiling .pio\build\black_sh33p\lib687\SD\SD.cpp.o
+Compiling .pio\build\black_sh33p\lib687\SD\sd_diskio.cpp.o
+Compiling .pio\build\black_sh33p\lib687\SD\sd_diskio_crc.c.o
+Compiling .pio\build\black_sh33p\libff1\BQ27220\bq27220.cpp.o
+Archiving .pio\build\black_sh33p\lib711\libFS.a
+Indexing .pio\build\black_sh33p\lib711\libFS.a
+Compiling .pio\build\black_sh33p\libff1\BQ27220\bq27220_data_memory.c.o
+Compiling .pio\build\black_sh33p\lib48f\XPowersLib\XPowersLibInterface.cpp.o
+Compiling .pio\build\black_sh33p\lib4c3\Preferences\Preferences.cpp.o
+Archiving .pio\build\black_sh33p\lib687\libSD.a
+Indexing .pio\build\black_sh33p\lib687\libSD.a
+Compiling .pio\build\black_sh33p\lib8e3\DNSServer\DNSServer.cpp.o
+Archiving .pio\build\black_sh33p\libff1\libBQ27220.a
+Indexing .pio\build\black_sh33p\libff1\libBQ27220.a
+Compiling .pio\build\black_sh33p\libccc\WebServer\Parsing.cpp.o
+Archiving .pio\build\black_sh33p\lib48f\libXPowersLib.a
+Indexing .pio\build\black_sh33p\lib48f\libXPowersLib.a
+Compiling .pio\build\black_sh33p\libccc\WebServer\WebServer.cpp.o
+Archiving .pio\build\black_sh33p\lib4c3\libPreferences.a
+Indexing .pio\build\black_sh33p\lib4c3\libPreferences.a
+Compiling .pio\build\black_sh33p\libccc\WebServer\detail\mimetable.cpp.o
+Archiving .pio\build\black_sh33p\lib8e3\libDNSServer.a
+Indexing .pio\build\black_sh33p\lib8e3\libDNSServer.a
+Compiling .pio\build\black_sh33p\libd6d\SPIFFS\SPIFFS.cpp.o
+Compiling .pio\build\black_sh33p\libc2f\LittleFS\LittleFS.cpp.o
+Compiling .pio\build\black_sh33p\libc5a\TFT_eSPI\TFT_eSPI.cpp.o
+Archiving .pio\build\black_sh33p\libccc\libWebServer.a
+Indexing .pio\build\black_sh33p\libccc\libWebServer.a
+Compiling .pio\build\black_sh33p\FrameworkArduino\Esp.cpp.o
+Archiving .pio\build\black_sh33p\libd6d\libSPIFFS.a
+Indexing .pio\build\black_sh33p\libd6d\libSPIFFS.a
+Compiling .pio\build\black_sh33p\FrameworkArduino\FirmwareMSC.cpp.o
+Archiving .pio\build\black_sh33p\libc2f\libLittleFS.a
+Indexing .pio\build\black_sh33p\libc2f\libLittleFS.a
+Compiling .pio\build\black_sh33p\FrameworkArduino\FunctionalInterrupt.cpp.o
+Compiling .pio\build\black_sh33p\FrameworkArduino\HWCDC.cpp.o
+Compiling .pio\build\black_sh33p\FrameworkArduino\HardwareSerial.cpp.o
+Compiling .pio\build\black_sh33p\FrameworkArduino\IPAddress.cpp.o
+Compiling .pio\build\black_sh33p\FrameworkArduino\IPv6Address.cpp.o
+Compiling .pio\build\black_sh33p\FrameworkArduino\MD5Builder.cpp.o
+Compiling .pio\build\black_sh33p\FrameworkArduino\Print.cpp.o
+Compiling .pio\build\black_sh33p\FrameworkArduino\Stream.cpp.o
+Archiving .pio\build\black_sh33p\libc5a\libTFT_eSPI.a
+Indexing .pio\build\black_sh33p\libc5a\libTFT_eSPI.a
+Compiling .pio\build\black_sh33p\FrameworkArduino\StreamString.cpp.o
+Compiling .pio\build\black_sh33p\FrameworkArduino\Tone.cpp.o
+Compiling .pio\build\black_sh33p\FrameworkArduino\USB.cpp.o
+Compiling .pio\build\black_sh33p\FrameworkArduino\USBCDC.cpp.o
+Compiling .pio\build\black_sh33p\FrameworkArduino\USBMSC.cpp.o
+Compiling .pio\build\black_sh33p\FrameworkArduino\WMath.cpp.o
+Compiling .pio\build\black_sh33p\FrameworkArduino\WString.cpp.o
+Compiling .pio\build\black_sh33p\FrameworkArduino\base64.cpp.o
+Compiling .pio\build\black_sh33p\FrameworkArduino\cbuf.cpp.o
+Compiling .pio\build\black_sh33p\FrameworkArduino\esp32-hal-adc.c.o
+Compiling .pio\build\black_sh33p\FrameworkArduino\esp32-hal-bt.c.o
+Compiling .pio\build\black_sh33p\FrameworkArduino\esp32-hal-cpu.c.o
+Compiling .pio\build\black_sh33p\FrameworkArduino\esp32-hal-dac.c.o
+Compiling .pio\build\black_sh33p\FrameworkArduino\esp32-hal-gpio.c.o
+Compiling .pio\build\black_sh33p\FrameworkArduino\esp32-hal-i2c-slave.c.o
+Compiling .pio\build\black_sh33p\FrameworkArduino\esp32-hal-i2c.c.o
+Compiling .pio\build\black_sh33p\FrameworkArduino\esp32-hal-ledc.c.o
+Compiling .pio\build\black_sh33p\FrameworkArduino\esp32-hal-matrix.c.o
+Compiling .pio\build\black_sh33p\FrameworkArduino\esp32-hal-misc.c.o
+Compiling .pio\build\black_sh33p\FrameworkArduino\esp32-hal-psram.c.o
+Compiling .pio\build\black_sh33p\FrameworkArduino\esp32-hal-rgb-led.c.o
+Compiling .pio\build\black_sh33p\FrameworkArduino\esp32-hal-rmt.c.o
+Compiling .pio\build\black_sh33p\FrameworkArduino\esp32-hal-sigmadelta.c.o
+Compiling .pio\build\black_sh33p\FrameworkArduino\esp32-hal-spi.c.o
+Compiling .pio\build\black_sh33p\FrameworkArduino\esp32-hal-time.c.o
+Compiling .pio\build\black_sh33p\FrameworkArduino\esp32-hal-timer.c.o
+Compiling .pio\build\black_sh33p\FrameworkArduino\esp32-hal-tinyusb.c.o
+Compiling .pio\build\black_sh33p\FrameworkArduino\esp32-hal-touch.c.o
+Compiling .pio\build\black_sh33p\FrameworkArduino\esp32-hal-uart.c.o
+Compiling .pio\build\black_sh33p\FrameworkArduino\firmware_msc_fat.c.o
+Compiling .pio\build\black_sh33p\FrameworkArduino\libb64\cdecode.c.o
+Compiling .pio\build\black_sh33p\FrameworkArduino\libb64\cencode.c.o
+Compiling .pio\build\black_sh33p\FrameworkArduino\main.cpp.o
+Compiling .pio\build\black_sh33p\FrameworkArduino\stdlib_noniso.c.o
+Compiling .pio\build\black_sh33p\FrameworkArduino\wiring_pulse.c.o
+Compiling .pio\build\black_sh33p\FrameworkArduino\wiring_shift.c.o
+Archiving .pio\build\black_sh33p\libFrameworkArduino.a
+Indexing .pio\build\black_sh33p\libFrameworkArduino.a
+Linking .pio\build\black_sh33p\firmware.elf
+Retrieving maximum program size .pio\build\black_sh33p\firmware.elf
+Checking size .pio\build\black_sh33p\firmware.elf
+Advanced Memory Usage is available via "PlatformIO Home > Project Inspect"
+RAM:   [==        ]  21.3% (used 69716 bytes from 327680 bytes)
+Flash: [==        ]  19.9% (used 1306901 bytes from 6553600 bytes)
+Building .pio\build\black_sh33p\firmware.bin with action:
+  "$PYTHONEXE" "$OBJCOPY" --chip esp32s3 elf2image --flash_mode ${__get_board_flash_mode(__env__)} --flash_freq ${__get_board_f_image(__env__)} --flash_size 16MB --elf-sha256-offset 0xb0 -o $TARGET $SOURCES
+Building .pio\build\black_sh33p\firmware.bin
+esptool.py v4.11.0
+Creating esp32s3 image...
+Merged 3 ELF sections
+Successfully created esp32s3 image.
+======================== [SUCCESS] Took 323.27 seconds ========================

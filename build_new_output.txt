@@ -1,0 +1,245 @@
+Processing black_sh33p (platform: espressif32@6.13.0; board: T_Embed_PN532; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/T_Embed_PN532.html
+PLATFORM: Espressif 32 (6.13.0) > LilyGo T-Embed-PN532 (16M Flash 8M QSPI PSRAM)
+HARDWARE: ESP32S3 240MHz, 320KB RAM, 16MB Flash
+DEBUG: Current (cmsis-dap) External (cmsis-dap, esp-bridge, esp-builtin, esp-prog, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES: 
+ - framework-arduinoespressif32 @ 3.20017.241212+sha.dcc1105b 
+ - tool-esptoolpy @ 2.41100.260830 (4.11.0) 
+ - toolchain-riscv32-esp @ 8.4.0+2021r2-patch5 
+ - toolchain-xtensa-esp32s3 @ 8.4.0+2021r2-patch5
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Library Manager: Installing Carrier
+Warning! Could not find the package with 'Carrier' requirements
+Library Manager: Installing blespam
+Warning! Could not find the package with 'blespam' requirements
+Library Manager: Installing subghz
+Warning! Could not find the package with 'subghz' requirements
+Library Manager: Installing wifiatk
+Warning! Could not find the package with 'wifiatk' requirements
+Found 47 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- Adafruit NeoPixel @ 1.16.0
+|-- Adafruit PN532 @ 1.3.4
+|-- IRremoteESP8266 @ 2.9.0
+|-- NimBLE-Arduino @ 2.6.1
+|-- RadioLib @ 7.8.1
+|-- WiFi @ 2.0.0
+|-- RotaryEncoder @ 1.5.3
+|-- SD @ 2.0.0
+|-- BQ27220
+|-- Wire @ 2.0.0
+|-- XPowersLib @ 0.3.0
+|-- Preferences @ 2.0.0
+|-- DNSServer @ 2.0.0
+|-- WebServer @ 2.0.0
+|-- SPI @ 2.0.0
+|-- TFT_eSPI @ 2.5.43
+Building in release mode
+Compiling .pio\build\black_sh33p\FrameworkArduinoVariant\variant.cpp.o
+Compiling .pio\build\black_sh33p\src\hal\input_encoder.cpp.o
+Compiling .pio\build\black_sh33p\src\hal\logger.cpp.o
+Compiling .pio\build\black_sh33p\src\hal\power_pmu.cpp.o
+Compiling .pio\build\black_sh33p\src\hal\spi_bus.cpp.o
+Compiling .pio\build\black_sh33p\src\hal\storage_sd.cpp.o
+Compiling .pio\build\black_sh33p\src\main.cpp.o
+Compiling .pio\build\black_sh33p\src\modules\ble\ble_iphone.cpp.o
+Compiling .pio\build\black_sh33p\src\modules\blespam\ble_spam.cpp.o
+In file included from src/main.cpp:2:
+.pio/libdeps/black_sh33p/RadioLib/src/RadioLib.h:69:4: warning: #warning "Use of USB CDC for debug output is not recommended (might stop on first sleep). Use hardware UART instead." [-Wcpp]
+   #warning "Use of USB CDC for debug output is not recommended (might stop on first sleep). Use hardware UART instead."
+    ^~~~~~~
+src/modules/ble/ble_iphone.cpp: In function 'void {anonymous}::runIphoneTransferServer()':
+src/modules/ble/ble_iphone.cpp:141:16: warning: 'bool NimBLEService::start()' is deprecated: NimBLEService::start() has no effect. Services are started when the server is started. [-Wdeprecated-declarations]
+     svc->start();
+                ^
+In file included from .pio/libdeps/black_sh33p/NimBLE-Arduino/src/NimBLEDevice.h:299,
+                 from src/modules/ble/ble_iphone.cpp:7:
+.pio/libdeps/black_sh33p/NimBLE-Arduino/src/NimBLEService.h:51:10: note: declared here
+     bool start() { return true; }
+          ^~~~~
+Compiling .pio\build\black_sh33p\src\modules\carrier\carrier_menu.cpp.o
+Compiling .pio\build\black_sh33p\src\modules\chameleon\chameleon_ultra.cpp.o
+Compiling .pio\build\black_sh33p\src\modules\ir\ir_br.cpp.o
+Compiling .pio\build\black_sh33p\src\modules\nrf24\nrf24_tools.cpp.o
+In file included from src/modules/carrier/carrier_menu.cpp:4:
+.pio/libdeps/black_sh33p/RadioLib/src/RadioLib.h:69:4: warning: #warning "Use of USB CDC for debug output is not recommended (might stop on first sleep). Use hardware UART instead." [-Wcpp]
+   #warning "Use of USB CDC for debug output is not recommended (might stop on first sleep). Use hardware UART instead."
+    ^~~~~~~
+In file included from src/modules/nrf24/nrf24_tools.cpp:9:
+.pio/libdeps/black_sh33p/RadioLib/src/RadioLib.h:69:4: warning: #warning "Use of USB CDC for debug output is not recommended (might stop on first sleep). Use hardware UART instead." [-Wcpp]
+   #warning "Use of USB CDC for debug output is not recommended (might stop on first sleep). Use hardware UART instead."
+    ^~~~~~~
+In file included from src/modules/nrf24/nrf24_tools.cpp:3:
+src/config/theme.h:8:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kBgBlack      = 0x0841; // #08080A Preto profundo
+                 ^~~~~~~~
+src/config/theme.h:9:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kSurfaceDark  = 0x18E3; // #181C18 Cinza chumbo
+                 ^~~~~~~~~~~~
+src/config/theme.h:10:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kCardGray     = 0x2965; // #282C28 Cinza card selecionado
+                 ^~~~~~~~~
+src/config/theme.h:11:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kBorderGray   = 0x4228; // #404440 Borda sutil
+                 ^~~~~~~~~~~
+src/config/theme.h:12:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kTextMuted    = 0x9CF3; // #9C9E9C Cinza texto secundário
+                 ^~~~~~~~~~
+src/config/theme.h:13:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kTextPrimary  = 0xF7BE; // #F0F2F0 Branco suave
+                 ^~~~~~~~~~~~
+src/config/theme.h:15:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kRedAccent    = 0xD8A4; // #DC1420 Vermelho Black Sh33p
+                 ^~~~~~~~~~
+src/config/theme.h:16:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kRedBright    = 0xF800; // #FF0000 Vermelho alerta
+                 ^~~~~~~~~~
+src/config/theme.h:17:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kRedDark      = 0x6000; // #600000 Vermelho escuro
+                 ^~~~~~~~
+src/config/theme.h:19:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kStatusOk     = 0x2E8B; // #2ED158 Verde discreto para status OK
+                 ^~~~~~~~~
+src/config/theme.h:20:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kStatusWarn   = 0xFD20; // #FFA500 Laranja aviso
+                 ^~~~~~~~~~~
+src/config/theme.h:21:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline bool     kShowBorder   = true;   // border: 0 ou 1 em theme.json
+                 ^~~~~~~~~~~
+Compiling .pio\build\black_sh33p\src\modules\pentest\pentest_menu.cpp.o
+Compiling .pio\build\black_sh33p\src\modules\subghz\subghz_br.cpp.o
+Compiling .pio\build\black_sh33p\src\modules\wifi\wifi_tools.cpp.o
+Compiling .pio\build\black_sh33p\src\modules\wifiatk\wifi_attacks.cpp.o
+In file included from src/modules/pentest/pentest_menu.cpp:4:
+.pio/libdeps/black_sh33p/RadioLib/src/RadioLib.h:69:4: warning: #warning "Use of USB CDC for debug output is not recommended (might stop on first sleep). Use hardware UART instead." [-Wcpp]
+   #warning "Use of USB CDC for debug output is not recommended (might stop on first sleep). Use hardware UART instead."
+    ^~~~~~~
+In file included from src/modules/subghz/subghz_br.cpp:10:
+.pio/libdeps/black_sh33p/RadioLib/src/RadioLib.h:69:4: warning: #warning "Use of USB CDC for debug output is not recommended (might stop on first sleep). Use hardware UART instead." [-Wcpp]
+   #warning "Use of USB CDC for debug output is not recommended (might stop on first sleep). Use hardware UART instead."
+    ^~~~~~~
+In file included from src/modules/subghz/subghz_br.cpp:3:
+src/config/theme.h:8:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kBgBlack      = 0x0841; // #08080A Preto profundo
+                 ^~~~~~~~
+src/config/theme.h:9:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kSurfaceDark  = 0x18E3; // #181C18 Cinza chumbo
+                 ^~~~~~~~~~~~
+src/config/theme.h:10:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kCardGray     = 0x2965; // #282C28 Cinza card selecionado
+                 ^~~~~~~~~
+src/config/theme.h:11:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kBorderGray   = 0x4228; // #404440 Borda sutil
+                 ^~~~~~~~~~~
+src/config/theme.h:12:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kTextMuted    = 0x9CF3; // #9C9E9C Cinza texto secundário
+                 ^~~~~~~~~~
+src/config/theme.h:13:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kTextPrimary  = 0xF7BE; // #F0F2F0 Branco suave
+                 ^~~~~~~~~~~~
+src/config/theme.h:15:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kRedAccent    = 0xD8A4; // #DC1420 Vermelho Black Sh33p
+                 ^~~~~~~~~~
+src/config/theme.h:16:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kRedBright    = 0xF800; // #FF0000 Vermelho alerta
+                 ^~~~~~~~~~
+src/config/theme.h:17:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kRedDark      = 0x6000; // #600000 Vermelho escuro
+                 ^~~~~~~~
+src/config/theme.h:19:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kStatusOk     = 0x2E8B; // #2ED158 Verde discreto para status OK
+                 ^~~~~~~~~
+src/config/theme.h:20:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kStatusWarn   = 0xFD20; // #FFA500 Laranja aviso
+                 ^~~~~~~~~~~
+src/config/theme.h:21:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline bool     kShowBorder   = true;   // border: 0 ou 1 em theme.json
+                 ^~~~~~~~~~~
+In file included from src/modules/wifi/wifi_tools.cpp:3:
+src/config/theme.h:8:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kBgBlack      = 0x0841; // #08080A Preto profundo
+                 ^~~~~~~~
+src/config/theme.h:9:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kSurfaceDark  = 0x18E3; // #181C18 Cinza chumbo
+                 ^~~~~~~~~~~~
+src/config/theme.h:10:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kCardGray     = 0x2965; // #282C28 Cinza card selecionado
+                 ^~~~~~~~~
+src/config/theme.h:11:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kBorderGray   = 0x4228; // #404440 Borda sutil
+                 ^~~~~~~~~~~
+src/config/theme.h:12:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kTextMuted    = 0x9CF3; // #9C9E9C Cinza texto secundário
+                 ^~~~~~~~~~
+src/config/theme.h:13:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kTextPrimary  = 0xF7BE; // #F0F2F0 Branco suave
+                 ^~~~~~~~~~~~
+src/config/theme.h:15:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kRedAccent    = 0xD8A4; // #DC1420 Vermelho Black Sh33p
+                 ^~~~~~~~~~
+src/config/theme.h:16:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kRedBright    = 0xF800; // #FF0000 Vermelho alerta
+                 ^~~~~~~~~~
+src/config/theme.h:17:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kRedDark      = 0x6000; // #600000 Vermelho escuro
+                 ^~~~~~~~
+src/config/theme.h:19:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kStatusOk     = 0x2E8B; // #2ED158 Verde discreto para status OK
+                 ^~~~~~~~~
+src/config/theme.h:20:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline uint16_t kStatusWarn   = 0xFD20; // #FFA500 Laranja aviso
+                 ^~~~~~~~~~~
+src/config/theme.h:21:17: warning: inline variables are only available with -std=c++17 or -std=gnu++17
+ inline bool     kShowBorder   = true;   // border: 0 ou 1 em theme.json
+                 ^~~~~~~~~~~
+src/modules/pentest/pentest_menu.cpp: In function 'bool {anonymous}::ccInit(float, CC1101*&, Module*&)':
+src/modules/pentest/pentest_menu.cpp:46:9: error: 'BS_CC1101_CS' was not declared in this scope
+     if (BS_CC1101_CS < 0) return false;
+         ^~~~~~~~~~~~
+src/modules/pentest/pentest_menu.cpp:46:9: note: suggested alternative: 'BS_PIN_CC1101_CS'
+     if (BS_CC1101_CS < 0) return false;
+         ^~~~~~~~~~~~
+         BS_PIN_CC1101_CS
+src/modules/pentest/pentest_menu.cpp:52:29: error: 'BS_CC1101_CS' was not declared in this scope
+         outMod = new Module(BS_CC1101_CS, BS_CC1101_GDO0, RADIOLIB_NC, BS_CC1101_GDO2, SpiBus::instance());
+                             ^~~~~~~~~~~~
+src/modules/pentest/pentest_menu.cpp:52:29: note: suggested alternative: 'BS_PIN_CC1101_CS'
+         outMod = new Module(BS_CC1101_CS, BS_CC1101_GDO0, RADIOLIB_NC, BS_CC1101_GDO2, SpiBus::instance());
+                             ^~~~~~~~~~~~
+                             BS_PIN_CC1101_CS
+src/modules/pentest/pentest_menu.cpp:52:43: error: 'BS_CC1101_GDO0' was not declared in this scope
+         outMod = new Module(BS_CC1101_CS, BS_CC1101_GDO0, RADIOLIB_NC, BS_CC1101_GDO2, SpiBus::instance());
+                                           ^~~~~~~~~~~~~~
+src/modules/pentest/pentest_menu.cpp:52:43: note: suggested alternative: 'BS_PIN_CC1101_GDO0'
+         outMod = new Module(BS_CC1101_CS, BS_CC1101_GDO0, RADIOLIB_NC, BS_CC1101_GDO2, SpiBus::instance());
+                                           ^~~~~~~~~~~~~~
+                                           BS_PIN_CC1101_GDO0
+src/modules/pentest/pentest_menu.cpp:52:72: error: 'BS_CC1101_GDO2' was not declared in this scope
+         outMod = new Module(BS_CC1101_CS, BS_CC1101_GDO0, RADIOLIB_NC, BS_CC1101_GDO2, SpiBus::instance());
+                                                                        ^~~~~~~~~~~~~~
+src/modules/pentest/pentest_menu.cpp:52:72: note: suggested alternative: 'BS_PIN_CC1101_GDO2'
+         outMod = new Module(BS_CC1101_CS, BS_CC1101_GDO0, RADIOLIB_NC, BS_CC1101_GDO2, SpiBus::instance());
+                                                                        ^~~~~~~~~~~~~~
+                                                                        BS_PIN_CC1101_GDO2
+src/modules/pentest/pentest_menu.cpp: In function 'void {anonymous}::captureRollingCode()':
+src/modules/pentest/pentest_menu.cpp:341:9: error: 'BS_CC1101_CS' was not declared in this scope
+     if (BS_CC1101_CS < 0 || BS_CC1101_GDO2 < 0) {
+         ^~~~~~~~~~~~
+src/modules/pentest/pentest_menu.cpp:341:9: note: suggested alternative: 'BS_PIN_CC1101_CS'
+     if (BS_CC1101_CS < 0 || BS_CC1101_GDO2 < 0) {
+         ^~~~~~~~~~~~
+         BS_PIN_CC1101_CS
+src/modules/pentest/pentest_menu.cpp:341:29: error: 'BS_CC1101_GDO2' was not declared in this scope
+     if (BS_CC1101_CS < 0 || BS_CC1101_GDO2 < 0) {
+                             ^~~~~~~~~~~~~~
+src/modules/pentest/pentest_menu.cpp:341:29: note: suggested alternative: 'BS_PIN_CC1101_GDO2'
+     if (BS_CC1101_CS < 0 || BS_CC1101_GDO2 < 0) {
+                             ^~~~~~~~~~~~~~
+                             BS_PIN_CC1101_GDO2
+*** [.pio\build\black_sh33p\src\modules\pentest\pentest_menu.cpp.o] Error 1
+========================= [FAILED] Took 42.12 seconds =========================
