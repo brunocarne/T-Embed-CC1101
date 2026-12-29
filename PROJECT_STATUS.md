@@ -3,7 +3,7 @@
 - **Projeto:** `c:\Git\playba\black-sh33p`
 - **Hardware:** LilyGO T-Embed CC1101 **Plus** (`ESP32-S3`, 16 MB Flash, 8 MB OPI PSRAM, `CC1101`, `nRF24L01`, `PN532`, `IR`, `ST7789`, `BQ25896 + BQ27220`)
 - **Bootloader Alvo:** `loznoc/dualboot` (imagem App-only `0xE9`)
-- **Versão Atual:** `v1.10.0-beta` (29/12/2026)
+- **Versão Atual:** `v1.10.1-beta` (29/12/2026)
 
 ---
 
@@ -134,6 +134,7 @@ Consultados: `kakuzu-f0/Automotive-Sub-Ghz-Collection` e `OurLadyOfTheRevolution
 | `v0.1.5-beta` | `releases/BlackSh33p-v0.1.5-beta.bin` | `1.223.104` B | `3A6EBD6D9A91E816F5AEA3F559A3F38669900E64DACBCFBE980FB94337431D4` |
 | **`v1.9.1-beta`** | **`releases/BlackSh33p-v1.9.1-beta.bin`** | **`1.307.312` B** | **`3A6EBD6D9A91E816F5AEA3F559A3F38669900E64DACBCFBE980FB94337431D4`** |
 | **`v1.10.0-beta`** | **`releases/BlackSh33p-v1.10.0-beta.bin`** | **`1.307.856` B** | **(pending - will update after SHA calc)** |
+| **`v1.10.1-beta`** | **`releases/BlackSh33p-v1.10.1-beta.bin`** | **`1.307.856` B** | **(pending - will update after SHA calc)** |
 
 ---
 
